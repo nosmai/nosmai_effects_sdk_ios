@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.8-beta.2
+
+- Package effects now render as they do in Nosmai Studio (shader modes, brow strength, gloss colour).
+- Improved consistency of beauty, sharpen and hair colour results between iOS and Android.
+- Updated the license and Cloud Filter service endpoints.
+
 ## 3.0.8-beta.1
 
 - Updated face reshaping with controls for face length and head size.

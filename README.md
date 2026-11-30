@@ -42,19 +42,19 @@ Effects and camera frames are processed on the device for responsive previews.
 Internet access may still be required for licensing and cloud-delivered effect
 packages.
 
-## iOS beta 3.0.8-beta.1
+## iOS beta 3.0.8-beta.2
 
-This prerelease adds Face Length and Head Size to the face reshaping API.
+This beta updates package rendering to match Nosmai Studio and improves beauty, sharpen and hair colour consistency across iOS and Android. See the [changelog](CHANGELOG.md#308-beta2) for all changes.
 
-Download [the beta framework and checksum](https://github.com/nosmai/nosmai_effects_sdk_ios/releases/tag/v3.0.8-beta.1).
-Run `shasum -a 256 -c SHA256SUMS`, unzip the archive, and set
-`nosmai.framework` to **Embed & Sign** in the iOS app target.
+Install the beta with CocoaPods.
 
-| Artifact | Size | SHA-256 |
-| --- | ---: | --- |
-| `nosmai.framework.zip` | 23,806,159 bytes | `8c1d61dbd314b67c666223bd74467a2af4d1b5fb38fafdc3cc7180abf90bec2f` |
+```ruby
+pod 'NosmaiCameraSDK', '3.0.8-beta.2'
+```
 
-## Requirements
+For manual installation, download [the beta framework and checksum](https://github.com/nosmai/nosmai_effects_sdk_ios/releases/tag/v3.0.8-beta.2). Run `shasum -a 256 -c SHA256SUMS`, unzip the archive, and set `nosmai.framework` to **Embed & Sign** in your iOS app target.
+
+## Stable release requirements
 
 | Item | Requirement |
 | --- | --- |
@@ -67,7 +67,7 @@ Run `shasum -a 256 -c SHA256SUMS`, unzip the archive, and set
 The current framework does not include an iOS Simulator slice. A valid Nosmai
 commercial license and license key are required.
 
-## CocoaPods
+## Stable CocoaPods release
 
 The CocoaPod remains available under its established package name. Version
 `3.0.7` resolves the verified native SDK `v3.0.7` framework release.
@@ -82,7 +82,7 @@ pod 'NosmaiCameraSDK', '3.0.7'
 - Improved overall performance and runtime stability.
 - General reliability improvements.
 
-## Download
+## Stable download
 
 Download `nosmai.framework.zip` and `SHA256SUMS` from the
 [latest GitHub release](https://github.com/nosmai/nosmai_effects_sdk_ios/releases/latest).
