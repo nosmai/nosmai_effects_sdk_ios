@@ -12,6 +12,8 @@ streaming integrations.
 It is designed for native iPhone and iPad camera, social media, video,
 live streaming, video chat, virtual makeup, and branded AR applications.
 
+Install the `NosmaiCameraSDK` CocoaPod or embed the release framework manually. [Installation guide](https://nosmai.com/docs/effects/installation/ios/) · [Camera quickstart](https://nosmai.com/docs/effects/quickstart/ios/) · [API reference](https://nosmai.com/docs/effects/reference/api/ios/)
+
 ## Main features
 
 | Capability | iOS SDK features |
@@ -84,12 +86,6 @@ Verify the archive before integration:
 ```bash
 shasum -a 256 -c SHA256SUMS
 ```
-
-## Documentation
-
-See the [complete iOS integration guide](https://nosmai.com/docs/effects/installation/ios/)
-for installation, permissions, camera lifecycle, effects, recording, streaming,
-and troubleshooting.
 
 ## Support
 

@@ -9,7 +9,8 @@ Pod::Spec.new do |s|
     cloud .nosmai packages.
     A valid Nosmai license key and written authorization are required.
   DESC
-  s.homepage         = 'https://github.com/nosmai/nosmai_effects_sdk_ios'
+  s.homepage         = 'https://nosmai.com/effects/'
+  s.documentation_url = 'https://nosmai.com/docs/effects/installation/ios/'
   s.license          = { :type => 'Proprietary', :text => 'See LICENSE file' }
   s.author           = { 'Nosmai' => 'admin@nosmai.com' }
   s.platform         = :ios, '15.0'
