@@ -59,11 +59,10 @@ commercial license and license key are required.
 
 ## CocoaPods
 
-The CocoaPod remains available under its established package name. Version
-`3.0.8` resolves the verified native SDK `v3.0.8` framework release.
+Add the tagged Nosmai podspec to your Podfile and run `pod install`. CocoaPods Trunk is read-only, so this release is distributed through Nosmai’s GitHub repository.
 
 ```ruby
-pod 'NosmaiCameraSDK', '3.0.8'
+pod 'NosmaiCameraSDK', :podspec => 'https://raw.githubusercontent.com/nosmai/nosmai_effects_sdk_ios/v3.0.8/NosmaiCameraSDK.podspec'
 ```
 
 ## Upgrading from 3.0.7

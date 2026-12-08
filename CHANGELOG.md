@@ -16,6 +16,7 @@
 
 ### Integration notes
 
+- Install 3.0.8 from the tagged podspec. The [CocoaPods installation instructions](README.md#cocoapods) include the Podfile entry.
 - Updated the connections used for license activation and Cloud Filters.
 - Removed development-only filter discovery, logging and rendering overrides from the public SDK. Apps that used debug discovery to list bundled filters can use `getFilters` or `getLocalFilters`.
 
