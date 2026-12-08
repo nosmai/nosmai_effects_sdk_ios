@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'NosmaiCameraSDK'
-  s.version          = '3.0.7'
+  s.version          = '3.0.8'
   s.summary          = 'Real-time camera effects, beauty, AR, backgrounds, and recording for iOS.'
   s.description      = <<-DESC
     Nosmai Effects SDK for iOS is a proprietary framework for real-time camera
@@ -17,8 +17,8 @@ Pod::Spec.new do |s|
   s.swift_version    = '5.0'
 
   s.source           = {
-    :http => 'https://github.com/nosmai/nosmai_effects_sdk_ios/releases/download/v3.0.7/nosmai.framework.zip',
-    :sha256 => 'a6355f72886391caccbf05141f49d38edd82aeec436434e1f206d329f56b13a4'
+    :http => 'https://github.com/nosmai/nosmai_effects_sdk_ios/releases/download/v3.0.8/nosmai.framework.zip',
+    :sha256 => '38ce978a027561dc6baacbcc37bd56daa2726b01e646b8787684a6822298f4bc'
   }
 
   s.vendored_frameworks = 'nosmai.framework'

@@ -1,7 +1,7 @@
 # Nosmai Effects SDK for iOS
 
 [![iOS 15+](https://img.shields.io/badge/iOS-15%2B-blue)](https://developer.apple.com/ios/)
-[![Native SDK 3.0.7](https://img.shields.io/badge/native%20SDK-3.0.7-blue)](../../releases/tag/v3.0.7)
+[![Native SDK 3.0.8](https://img.shields.io/badge/native%20SDK-3.0.8-blue)](../../releases/tag/v3.0.8)
 [![Architecture arm64](https://img.shields.io/badge/architecture-arm64-lightgrey)](https://developer.apple.com/documentation/xcode/build-settings-reference)
 
 Nosmai Effects SDK for iOS is a real-time iOS camera effects SDK for AR face
@@ -48,8 +48,8 @@ packages.
 
 | Item | Requirement |
 | --- | --- |
-| Native SDK version | `3.0.7` |
-| CocoaPod version | `3.0.7` |
+| Native SDK version | `3.0.8` |
+| CocoaPod version | `3.0.8` |
 | Minimum iOS version | iOS 15.0 |
 | Supported architecture | Physical arm64 device |
 | Binary | Dynamic `nosmai.framework` |
@@ -60,26 +60,26 @@ commercial license and license key are required.
 ## CocoaPods
 
 The CocoaPod remains available under its established package name. Version
-`3.0.7` resolves the verified native SDK `v3.0.7` framework release.
+`3.0.8` resolves the verified native SDK `v3.0.8` framework release.
 
 ```ruby
-pod 'NosmaiCameraSDK', '3.0.7'
+pod 'NosmaiCameraSDK', '3.0.8'
 ```
 
-## What's new in 3.0.7
+## Upgrading from 3.0.7
 
-- Improved face-tracking consistency for beauty, makeup, and combined effects.
-- Improved overall performance and runtime stability.
-- General reliability improvements.
+Apps that used debug filter discovery should use `getFilters` for typed filter information or `getLocalFilters` for dictionary results. The SDK also removes development-only logging, reshape diagnostics, and reflection and lighting overrides.
+
+See the [changelog](CHANGELOG.md) for camera, recording, beauty and avatar updates.
 
 ## Download
 
 Download `nosmai.framework.zip` and `SHA256SUMS` from the
-[latest GitHub release](https://github.com/nosmai/nosmai_effects_sdk_ios/releases/latest).
+[3.0.8 release](https://github.com/nosmai/nosmai_effects_sdk_ios/releases/tag/v3.0.8).
 
 | Artifact | Size | SHA-256 |
 | --- | ---: | --- |
-| `nosmai.framework.zip` | 27,200,994 bytes (25.9 MiB) | `a6355f72886391caccbf05141f49d38edd82aeec436434e1f206d329f56b13a4` |
+| `nosmai.framework.zip` | 24,785,773 bytes (23.6 MiB) | `38ce978a027561dc6baacbcc37bd56daa2726b01e646b8787684a6822298f4bc` |
 
 Verify the archive before integration:
 

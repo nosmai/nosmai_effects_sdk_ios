@@ -1,5 +1,26 @@
 # Changelog
 
+## 3.0.8
+
+### Camera, streaming and recording
+
+- Fixed a freeze that could leave the live preview or stream stuck, or end an active recording, when opening Control Center or Notification Center.
+- Improved switching and removal of filters and video backgrounds. Removing a filter while it loads cancels the pending application.
+- Reduced face tracking and makeup processing when those effects are inactive.
+
+### Beauty and AR effects
+
+- Added Face Length and Head Size controls and expanded reshaping options for the eyes, nose and lips. Existing face-shaping APIs remain available.
+- Improved the match with Nosmai Studio for eyebrow intensity, lip gloss color and packaged makeup. Sharpening and hair color also render more consistently across iOS and Android.
+- An active avatar can now use a solid color, an image, a video, a transparent background or live video frames as its background.
+
+### Integration notes
+
+- Updated the connections used for license activation and Cloud Filters.
+- Removed development-only filter discovery, logging and rendering overrides from the public SDK. Apps that used debug discovery to list bundled filters can use `getFilters` or `getLocalFilters`.
+
+Requires a physical arm64 iPhone or iPad running iOS 15 or later.
+
 ## 3.0.7
 
 - Improved face-tracking consistency for beauty, makeup, and combined effects.
