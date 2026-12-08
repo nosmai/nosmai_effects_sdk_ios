@@ -22,9 +22,9 @@ Install the `NosmaiCameraSDK` CocoaPod or embed the release framework manually. 
 | Beauty filters | Skin smoothing, skin whitening, sharpening, teeth whitening, and adjustable intensity |
 | Virtual makeup | Lipstick, blusher, eyeshadow, eyelashes, eyebrows, and eye color |
 | Face reshape | Face slimming plus adjustable eyes, nose, chin, jaw, lips, forehead, and brows |
-| AR face effects | Face-tracked 2D and 3D masks, stickers, particles, animations, and protected `.nosmai` packages |
-| Background effects | Background segmentation, blur, solid color, image, video, and authored background packages |
-| Local and cloud effects | Bundled packages plus catalog browsing, downloading, caching, applying, and removal |
+| AR face effects | Face-tracked 2D and 3D masks, stickers, particles, animations, and protected external filters |
+| Background effects | Background segmentation, blur, solid color, image, video, and external background filters |
+| Local and cloud effects | Bundled external filters and a cloud catalog for browsing, downloading, caching, applying, and removing filters |
 | Interactive camera games | Exclusive `.nosmai` games with normalized tap input, lifecycle handling, and game events |
 | Capture and recording | Processed photo capture, filtered video recording, and camera lifecycle controls |
 | Live streaming | Processed pixel-buffer output for authorized live-streaming and custom-render integrations |
@@ -41,8 +41,7 @@ Install the `NosmaiCameraSDK` CocoaPod or embed the release framework manually. 
 ## On-device processing
 
 Effects and camera frames are processed on the device for responsive previews.
-Internet access may still be required for licensing and cloud-delivered effect
-packages.
+Internet access may still be required for licensing and cloud-delivered external filters.
 
 ## Requirements
 

@@ -11,7 +11,7 @@
 ### Beauty and AR effects
 
 - Added Face Length and Head Size controls and expanded reshaping options for the eyes, nose and lips. Existing face-shaping APIs remain available.
-- Improved the match with Nosmai Studio for eyebrow intensity, lip gloss color and packaged makeup. Sharpening and hair color also render more consistently across iOS and Android.
+- Eyebrow intensity, lip gloss color and makeup in external filters now more closely match their appearance in Nosmai Studio. Sharpening and hair color also render more consistently across iOS and Android.
 - An active avatar can now use a solid color, an image, a video, a transparent background or live video frames as its background.
 
 ### Integration notes
