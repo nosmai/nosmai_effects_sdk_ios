@@ -1,7 +1,7 @@
 # Nosmai Effects SDK for iOS
 
 [![iOS 15+](https://img.shields.io/badge/iOS-15%2B-blue)](https://developer.apple.com/ios/)
-[![Native SDK 3.0.8](https://img.shields.io/badge/native%20SDK-3.0.8-blue)](../../releases/tag/v3.0.8)
+[![Native SDK 3.0.9-beta.1](https://img.shields.io/badge/native%20SDK-3.0.9--beta.1-blue)](../../releases/tag/v3.0.9-beta.1)
 [![Architecture arm64](https://img.shields.io/badge/architecture-arm64-lightgrey)](https://developer.apple.com/documentation/xcode/build-settings-reference)
 
 Nosmai Effects SDK for iOS is a real-time iOS camera effects SDK for AR face
@@ -47,8 +47,8 @@ Internet access may still be required for licensing and cloud-delivered external
 
 | Item | Requirement |
 | --- | --- |
-| Native SDK version | `3.0.8` |
-| CocoaPod version | `3.0.8` |
+| Native SDK version | `3.0.9-beta.1` |
+| CocoaPod version | `3.0.9-beta.1` |
 | Minimum iOS version | iOS 15.0 |
 | Supported architecture | Physical arm64 device |
 | Binary | Dynamic `nosmai.framework` |
@@ -61,23 +61,21 @@ commercial license and license key are required.
 Add the tagged Nosmai podspec to your Podfile and run `pod install`. CocoaPods Trunk is read-only, so this release is distributed through Nosmai’s GitHub repository.
 
 ```ruby
-pod 'NosmaiCameraSDK', :podspec => 'https://raw.githubusercontent.com/nosmai/nosmai_effects_sdk_ios/v3.0.8/NosmaiCameraSDK.podspec'
+pod 'NosmaiCameraSDK', :podspec => 'https://raw.githubusercontent.com/nosmai/nosmai_effects_sdk_ios/v3.0.9-beta.1/NosmaiCameraSDK.podspec'
 ```
 
-## Upgrading from 3.0.7
+## Beta integration
 
-Apps that used debug filter discovery should use `getFilters` for typed filter information or `getLocalFilters` for dictionary results. The SDK also removes development-only logging, reshape diagnostics, and reflection and lighting overrides.
-
-See the [changelog](CHANGELOG.md) for camera, recording, beauty and avatar updates.
+For changes in this beta, see the [changelog](CHANGELOG.md).
 
 ## Download
 
 Download `nosmai.framework.zip` and `SHA256SUMS` from the
-[3.0.8 release](https://github.com/nosmai/nosmai_effects_sdk_ios/releases/tag/v3.0.8).
+[3.0.9-beta.1 release](https://github.com/nosmai/nosmai_effects_sdk_ios/releases/tag/v3.0.9-beta.1).
 
 | Artifact | Size | SHA-256 |
 | --- | ---: | --- |
-| `nosmai.framework.zip` | 24,785,773 bytes (23.6 MiB) | `38ce978a027561dc6baacbcc37bd56daa2726b01e646b8787684a6822298f4bc` |
+| `nosmai.framework.zip` | 26,768,293 bytes (25.5 MiB) | `e6f4a06fa62c0ef67dc9f0cbabcc78e7093e1f4c3827fed1a72e01704f07ea42` |
 
 Verify the archive before integration:
 
